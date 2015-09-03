@@ -23,3 +23,11 @@ Public Sub New(ByVal ship As ShipName) - line 79
 Public ReadOnly Property Direction() As Direction - line 73
 
 Public ReadOnly Property Column() As Integer - line 67
+
+_AlMediumPlayer.vb_
+
+Public Sub New(ByVal controller As BattleShipsGame) - line 20
+
+Friend Sub New(ByVal shootat As Location, ByVal source As Location) - line 40
+
+Public Sub New(ByVal game As BattleShipsGame) - line 93
