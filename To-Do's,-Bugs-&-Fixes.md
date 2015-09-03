@@ -2,7 +2,7 @@
 
 List of comments in the code indicating a 'to do' 
 
-UtilityFunctions.vb
+_UtilityFunctions.vb_
 
 
 'SwinGame.FillRectangle(Color.Blue, left, top, width, height) - line 101
