@@ -12,3 +12,9 @@ _UtilityFunctions.vb_
 _MenuController.vb_
 
 'SwinGame.DrawText("Main Menu", Color.White, GameFont("ArialLarge"), 50, 50) - line 117
+
+'SwinGame.DrawText("Paused", Color.White, GameFont("ArialLarge"), 50, 50) - line 127
+
+'SwinGame.DrawText("Settings", Color.White, GameFont("ArialLarge"), 50, 50) - line 140
+
+'SwinGame.FillRectangle(Color.White, btnLeft, btnTop, BUTTON_WIDTH, BUTTON_HEIGHT) - line 173
