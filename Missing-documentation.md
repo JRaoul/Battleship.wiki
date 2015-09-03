@@ -79,3 +79,17 @@ Private Sub FreeSounds() - 244
 Private Sub FreeMusic() - 251
 
 Public Sub FreeResources() - 258
+
+_UtilityFunctions.vb_
+
+Public Sub DrawAnimationSequence() - line 263
+
+Public Sub DrawAnimations() - line 257
+
+Public Sub UpdateAnimations() - line 242
+
+Private Sub AddAnimation(ByVal row As Integer, ByVal col As Integer, ByVal image As String) - line 224
+
+Public Sub AddSplash(ByVal row As Integer, ByVal col As Integer) - line 218
+
+Public Sub AddExplosion(ByVal row As Integer, ByVal col As Integer) - line 214
