@@ -6,9 +6,9 @@ Start Time: [18:15]
 
 End Time: [18:35]
 
-# Decisions
+Decisions
 =========
 •	None required.
 
-# Actions
+Actions
 =======
