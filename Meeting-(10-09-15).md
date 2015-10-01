@@ -16,7 +16,7 @@ _Week 5_
 _Week 6_
 * Link team slack with trello board - JW
 * Update trello board with project and sprint backlog columns – CK
-* Populate project backlog – 
-* Populate sprint backlog – 
-* Prioritise tasks in low, medium or high categories - 
-* Give each tasks a time estimate in hours - 
+* Populate project backlog – All
+* Populate sprint backlog – All
+* Prioritise tasks in low, medium or high categories - All
+* Give each tasks a time estimate in hours - All
