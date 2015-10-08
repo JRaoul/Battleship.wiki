@@ -45,5 +45,7 @@ Product demonstrated to the product owner - YES
 Product owner agreed all features were 'done' - YES
 
 ### Sprint Retrospective
-Time tracking and estimates good have gone better
-Members not communicating on slack as often as they should
+* Time tracking and estimates good have gone better
+* Members not communicating on slack as often as they should
+* Members could be more organised in keeping on track with the tasks and informing others of the progress
+* Remember to create a separate branch for fixing each bug/feature to keep a record of the changes and not to override anybodys' work
