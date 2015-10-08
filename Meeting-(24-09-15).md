@@ -14,7 +14,7 @@ Actions
 =======
 _Week 7_
 
-### Daily Scrum
+### Sprint Work
 
 JW - 
 * Play button bug, 
