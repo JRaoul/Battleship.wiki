@@ -14,9 +14,15 @@ Actions
 =======
 _Week 7_
 
-* Daily Scrum
-JW - Play button bug, Tile numbering feature
+### Daily Scrum
 
-CK - Shots counter bug
+JW - 
+* Play button bug, 
+* Tile numbering feature
 
-YG - Ship orientation, Ship placement
+CK - 
+* Shots counter bug
+
+YG - 
+* Ship orientation, 
+* Ship placement
