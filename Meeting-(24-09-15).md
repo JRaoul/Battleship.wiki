@@ -45,6 +45,13 @@ Product demonstrated to the product owner - YES
 Product owner agreed all features were 'done' - YES
 
 ### Sprint Retrospective
+
+What went well?
+* Members made quick decisions on who will do what
+* Members came up with a colour code for priority
+* Members did all the tasks they were assigned to do
+
+What could be improved?
 * Time tracking and estimates good have gone better
 * Members not communicating on slack as often as they should
 * Members could be more organised in keeping on track with the tasks and informing others of the progress
