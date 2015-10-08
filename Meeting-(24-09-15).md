@@ -30,3 +30,17 @@ YG -
 ### Daily Scrum
 
 CK - Was originally going to do the game end bug but couldn't locate any issues in that particular function in the code, thinking more it is a possible extension. So chose a different issue from the project backlog (shots counter) by order of priority. Updated the function by moving the shot += 1 line from always running to inside the constraints of when it either hits or misses.
+
+### Sprint Review
+Features completed - 
+* Ship orientation
+* Ship placement
+* Tile numbering
+* Play button
+* Shots counter 
+
+
+Product demonstrated to the product owner - YES
+
+### Sprint Retrospective
+Time tracking and estimates good have gone better
