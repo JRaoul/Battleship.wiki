@@ -42,5 +42,7 @@ Features completed -
 
 Product demonstrated to the product owner - YES
 
+Product owner agreed all features were 'done' - YES
+
 ### Sprint Retrospective
 Time tracking and estimates good have gone better
