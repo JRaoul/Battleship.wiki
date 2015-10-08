@@ -46,3 +46,4 @@ Product owner agreed all features were 'done' - YES
 
 ### Sprint Retrospective
 Time tracking and estimates good have gone better
+Members not communicating on slack as often as they should
