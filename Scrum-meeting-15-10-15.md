@@ -7,7 +7,8 @@ Couldn't fix the bug. Suspects the bug is with the user interface and not the co
 
 
 Plan to do next
-restrospective, Alert message bug
+
+Restrospective, Alert message bug
 
 ## Christine
 What you are working on?
