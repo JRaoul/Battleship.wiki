@@ -13,7 +13,8 @@ Couldn't fix the bug. Suspects the bug is with the user interface and not the co
 Restrospective, Alert message bug
 
 ## Christine
-** what have you done?
+**what have you done?
+
 Game end bug
 
 **What you are still working on?**
