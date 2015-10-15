@@ -1,11 +1,13 @@
 ## Yasser
 What you are working on?
+High score Bug
 
 Any roadblocks?
+Couldn't fix the bug. Suspects the bug is with the user interface and not the code.
 
 
 Plan to do next
-restrospective
+restrospective, Alert message bug
 
 ## Christine
 What you are working on?
