@@ -31,6 +31,8 @@ YG -
 
 CK - Was originally going to do the game end bug but couldn't locate any issues in that particular function in the code, thinking more it is a possible extension. So chose a different issue from the project backlog (shots counter) by order of priority. Updated the function by moving the shot += 1 line from always running to inside the constraints of when it either hits or misses.
 
+YG - The tasks were assigned by individual choices, and I felt taking two major tasks (RED CODED)would be a good challenge.The tasks seem difficult as a lot of coding is required in C#, which I had no clue of . However, the work has been going good with some help with coding. Hopefully, will finish it as soon as possible.
+
 ### Sprint Review
 Features completed - 
 * Ship orientation
