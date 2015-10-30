@@ -1,3 +1,11 @@
+//find the source in _LastHit
+			foreach (Target t in _LastHit) {
+				if ((!foundOriginal && t.ShotAt == source) || (foundOriginal & t.Source == source)) {
+					current = t;
+					_LastHit.Remove(t);
+					break; // TODO: might not be correct. Was : Exit For
+
+
 # To Do
 
 List of comments in the code indicating a 'to do' 
