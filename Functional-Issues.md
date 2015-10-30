@@ -8,3 +8,5 @@
 4. The shot counter counts the shot more than once if the same tile is clicked on.
 
 5. The direction arrows in the ship placement screen always moves the ship to the same tile on the screen regardless of where the user is clicking.
+
+6. When a user is placing their ships and the tile is already taken by another ship, an error message appears to say the tile is already selected but if the user goes on to successfully place the ship the message doesn't disappear and will only go away until the user gets another error.
